@@ -2,7 +2,7 @@
 **Candidate Name:** Shreyansh Pande
 **Institution & Roll Identifier:** VIT Bhopal University | 23BCE10701
 **GitHub Repository Link:** <https://github.com/shreyanshVIT23/yubi-challenge-voice-audit>
-**Target Commit Hash:** 92263ab8f7c5ec974bcdb4ab193de07538bb0055 (final code; the submitted commit is its direct child and changes only this line)
+**Target Commit Hash:** 92263ab8f7c5ec974bcdb4ab193de07538bb0055 (final code; later commits change only SUBMISSION.md)
 
 ## 1. Problem Definition
 
@@ -88,4 +88,3 @@ Continuously audit voice-agent transcripts (100k calls/day) against compliance a
 - **Dead regex branch.** In `\b(never|n't)\b`, "n't" never matches "don't": there is no word boundary before it. A regression test caught it; `n't\b` moved outside.
 - **Wrong benchmark assumptions.** The AI predicted flat memory. Docker runs showed memory grows with call count, and that `platform.processor()` forks `uname`, inflating child memory. Fixed (no subprocess), measured with tracemalloc, documented.
 - **Flattering metrics.** The AI-written rules scored 0.977 on AI-generated data but 0.698 on my blind calls. Reported, not patched.
-
